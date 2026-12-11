@@ -4,7 +4,7 @@ A Windows endpoint agent that watches processes, outbound connections, files, st
 
 ## Install and run
 
-1. Download [`thertix-app-windows.zip`](https://github.com/abrahymbarmak129-del/thertix-app-windows/releases/download/v1.1.0/thertix-app-windows.zip) and extract it.
+1. Download [`thertix-app-windows.zip`](https://github.com/abrahymbarmak129-del/thertix-app-windows/releases/download/v1.2.0/thertix-app-windows.zip) and extract it.
 2. Copy the extracted `thertix-app-windows` folder somewhere permanent.
 3. Double-click `run-thertix-agent.bat`. The local dashboard opens at `http://127.0.0.1:8787`.
 
