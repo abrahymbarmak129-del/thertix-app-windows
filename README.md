@@ -2,9 +2,16 @@
 
 A Windows endpoint agent that watches processes, outbound connections, files, startup entries, and optional file-hash reputation. It alerts on suspicious activity, quarantines eligible files without deleting them, and syncs detections to your Thertix platform.
 
+## No sign-in
+
+This build opens with no account, no password and no sign-in step. The agent
+syncs detections with the platform's publishable (public client) key and row
+level security decides what it may write. To require a sign-in again, set
+`"open_access": false` in the `platform` section of `config.json`.
+
 ## Install and run
 
-1. Download [`thertix-app-windows.zip`](https://github.com/abrahymbarmak129-del/thertix-app-windows/releases/download/v1.2.1/thertix-app-windows.zip) and extract it.
+1. Download [`thertix-app-windows.zip`](https://github.com/abrahymbarmak129-del/thertix-app-windows/releases/download/v1.2.2/thertix-app-windows.zip) and extract it.
 2. Copy the extracted `thertix-app-windows` folder somewhere permanent.
 3. Double-click `run-thertix-agent.bat`. The local dashboard opens at `http://127.0.0.1:8787`.
 
